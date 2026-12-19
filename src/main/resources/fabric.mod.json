@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "cinematicswords",
+  "version": "${version}",
+  "name": "Ultimate Cinematic Swords",
+  "description": "Four legendary animated swords with 10-12 second cinematic anime cutscenes, letterbox bars, FOV snaps, blood moon rings, lightning storms, and 40+ light-speed dimensional rift slashes for Minecraft 1.21.1 Fabric!",
+  "authors": [
+    "Win",
+    "Alpha"
+  ],
+  "license": "MIT",
+  "icon": "assets/cinematicswords/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.win.cinematicswords.CinematicSwordsMod"
+    ],
+    "client": [
+      "com.win.cinematicswords.CinematicSwordsClient"
+    ]
+  },
+  "mixins": [
+    "cinematicswords.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
